@@ -95,16 +95,7 @@ Prices are rough USD estimates per unit. Links are AliExpress searches, so pick 
 
 ## Firmware
 
-File: [`picoscope/picoscope.ino`](picoscope/picoscope.ino) (single Arduino sketch, untested on hardware so far)
-
-- Board package: Raspberry Pi Pico / RP2040 by Earle Philhower (arduino-pico)
-- Libraries: Adafruit GFX and Adafruit ILI9341 (swap for an ST7789 library if your screen uses that chip)
-- Sampling: ADC + DMA grabs 600 samples per frame, then the code finds a rising-edge trigger and shows 300 of them
-- Speeds: 500k, 100k, 50k, 20k, 5k and 1k samples/s (turn encoder 1)
-- Controls: encoder 1 = time scale, press = hold. Encoder 2 = trigger level, press = trigger at the middle of the signal
-- If an encoder turns the wrong way, swap the `++` and `--` in `turn1()` or `turn2()`
-- If you fit the LM4040 reference, change `vref` from 3.3 to 3.0
-
+The firmware reads the voltage on GP26 with the Pico's 12-bit ADC (values 0 to 4095), 300 times per frame. It maps each reading to a pixel height and joins the points with drawLine() on the ILI9341 screen over SPI. It erases the old trace in black first to avoid flicker, then repeats. It uses polled analogRead() with no trigger, so the wave can drift sideways.
 
 ## for later
 
