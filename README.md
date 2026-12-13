@@ -1,6 +1,9 @@
 # Picoscope
 
 
+![CAD Project](https://cad.onshape.com/documents/1eceb7fd0fbe0ece05f2561c/w/b130d702f6b3c8d267f09ded/e/4feee9e8504d0d0931422360?renderMode=0&uiState=6b1ea10fbb4b2dcf5d664ffd)
+
+
 A small DIY oscilloscope built around a Raspberry Pi Pico. It reads a signal on the Pico's ADC, draws the waveform on a 2.5" TFT, and shows voltage and frequency. Two rotary encoders control the time scale and trigger.
 
 
