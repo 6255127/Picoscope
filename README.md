@@ -1,17 +1,8 @@
 # Picoscope
 
-![Status](https://img.shields.io/badge/status-design%20stage-orange)
-![Board](https://img.shields.io/badge/board-Raspberry%20Pi%20Pico-c51a4a)
-![Firmware](https://img.shields.io/badge/firmware-Arduino-00979d)
-![Design](https://img.shields.io/badge/design-KiCad-314cb0)
-![Cost](https://img.shields.io/badge/cost-~%2433-green)
-[![Schematic](https://img.shields.io/badge/Schematic-view-blue)](#design)
-[![PCB](https://img.shields.io/badge/PCB%20(2D%20design)-view-blue)](#design)
-[![3D design](https://img.shields.io/badge/3D%20design-view-blue)](#design)
 
 A small DIY oscilloscope built around a Raspberry Pi Pico. It reads a signal on the Pico's ADC, draws the waveform on a 2.5" TFT, and shows voltage and frequency. Two rotary encoders control the time scale and trigger.
 
-> Status: design stage. Nothing here has been built or measured yet, so all numbers below are targets, not results.
 
 ## What it does
 
@@ -42,7 +33,6 @@ A small DIY oscilloscope built around a Raspberry Pi Pico. It reads a signal on 
 - Input divider: 100k + 47k, with two BAT85 diodes clamping to 3V3 and GND
 - Optional: LM4040 3.0 V reference, MCP6002 buffer, header for a fast external ADC later
 
-Full parts list: see [Bill of materials](#bill-of-materials).
 
 ## Pinout
 
@@ -60,31 +50,18 @@ Encoders and screen run from 3V3, never 5V.
 
 ## Design
 
-Click each one to open it. Order: schematic, then PCB, then 3D model.
+<img width="991" height="548" alt="Screenshot 2026-12-10 111340" src="https://github.com/user-attachments/assets/a4412a1c-b2ed-41f8-8449-1fb785655862" />
+<img width="1002" height="619" alt="Screenshot 2026-12-10 111351" src="https://github.com/user-attachments/assets/94596cdc-16b7-4608-b392-be7f0ffb7343" />
 
-<details>
-<summary><b>1. Schematic</b></summary>
 
-![Schematic](images/schematic.png)
+## PCB
 
-</details>
+<img width="644" height="318" alt="Screenshot 2026-12-08 210958" src="https://github.com/user-attachments/assets/68d33ac2-e835-4d5f-99d3-b2193e05ac96" />
+<img width="674" height="332" alt="Screenshot 2026-12-08 210937" src="https://github.com/user-attachments/assets/1601aac7-e8b7-4d1b-ba9c-a50fe565ab2f" />
+<img width="1043" height="579" alt="Screenshot 2026-12-08 204019" src="https://github.com/user-attachments/assets/1de89656-7f2f-4d9d-8e35-03cb24e663ae" />
+<img width="1036" height="564" alt="Screenshot 2026-12-08 204014" src="https://github.com/user-attachments/assets/f6644668-d7da-45e0-b0b2-cbde2d3014c4" />
+<img width="1172" height="743" alt="Screenshot 2026-12-08 204336" src="https://github.com/user-attachments/assets/cb68d789-6f28-4ac3-bad5-09c25a89d7a2" />
 
-<details>
-<summary><b>2. PCB (2D design)</b></summary>
-
-![PCB layout](images/pcb.png)
-
-</details>
-
-<details>
-<summary><b>3. 3D design</b></summary>
-
-![3D view of the board](images/3d-design.png)
-
-</details>
-
-### Photos
-![Build photo](images/build.jpg)
 
 ## Bill of materials
 
@@ -128,18 +105,8 @@ File: [`picoscope/picoscope.ino`](picoscope/picoscope.ino) (single Arduino sketc
 - If an encoder turns the wrong way, swap the `++` and `--` in `turn1()` or `turn2()`
 - If you fit the LM4040 reference, change `vref` from 3.3 to 3.0
 
-## How it works
 
-The probe goes through a 100k/47k divider (so 10 V becomes about 3.1 V) into the Pico's ADC. The diodes stop stray voltage from reaching the chip. The Pico samples into a buffer, finds a trigger point, then draws the buffer on the screen.
-
-## Build
-
-1. Wire it up using the pinout above (breadboard first).
-2. Flash the firmware to the Pico.
-3. Connect GP22 to the probe input and check for a 500 Hz square wave.
-4. Then move to a custom PCB (KiCad).
-
-## Ideas for later
+## for later
 
 - AC/DC coupling switch and a range switch
 - Offset circuit to see negative voltages
@@ -153,8 +120,3 @@ The probe goes through a 100k/47k divider (so 10 V becomes about 3.1 V) into the
 - [Pi Pico ADC input using DMA](https://iosoft.blog/pico-adc-dma/) - how the ADC FIFO and DMA are set up
 - Raspberry Pi pico-examples, `adc/dma_capture` - the same idea in the C SDK
 
-## Files
-
-- `picoscope/picoscope.ino` - firmware
-- `Picoscope_BOM.csv` - parts list
-- `README.md` - this file
