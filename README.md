@@ -65,6 +65,8 @@ Encoders and screen run from 3V3, never 5V.
 <img width="1036" height="564" alt="Screenshot 2026-12-08 204014" src="https://github.com/user-attachments/assets/f6644668-d7da-45e0-b0b2-cbde2d3014c4" />
 <img width="1172" height="743" alt="Screenshot 2026-12-08 204336" src="https://github.com/user-attachments/assets/cb68d789-6f28-4ac3-bad5-09c25a89d7a2" />
 
+## Case
+<img width="856" height="618" alt="Screenshot 2026-12-21 212656" src="https://github.com/user-attachments/assets/b64d2d66-88ce-4a8d-9994-44ea427a498a" />
 
 ## Bill of materials
 
