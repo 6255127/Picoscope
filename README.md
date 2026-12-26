@@ -68,33 +68,32 @@ Encoders and screen run from 3V3,
 
 ## Bill of materials
 
-Prices are rough USD estimates per unit. Links are AliExpress searches, so pick a listing yourself. Same data as [`Picoscope_BOM.csv`](Picoscope_BOM.csv).
+Prices are rough USD estimates .
 
-| Ref | Part | Value | Qty | Unit price (USD) | Link |
-|---|---|---|---|---|---|
-| U1 | Raspberry Pi Pico | RP2040 | 1 | 5.50 | [Buy](https://www.aliexpress.com/wholesale?SearchText=Raspberry+Pi+Pico) |
-| J1 | 2.5in SPI TFT display | ILI9341 or ST7789 | 1 | 9.50 | [Buy](https://www.aliexpress.com/wholesale?SearchText=2.5+inch+SPI+TFT+display) |
-| J2 J3 | Rotary encoder | KY-040 | 2 | 1.60 | [Buy](https://www.aliexpress.com/wholesale?SearchText=KY-040+rotary+encoder) |
-| J4 | BNC socket female 50ohm | Right angle, PCB mount | 1 | 0.52 | [Buy](https://www.aliexpress.com/wholesale?SearchText=BNC+KE+Q9+female+right+angle+PCB+50ohm) |
-| R1 | Resistor | 100k 1% | 1 | 0.15 | [Buy](https://www.aliexpress.com/wholesale?SearchText=100k+ohm+1%25+resistor+1%2F4W) |
-| R2 | Resistor | 47k 1% | 1 | 0.15 | [Buy](https://www.aliexpress.com/wholesale?SearchText=47k+ohm+1%25+resistor+1%2F4W) |
-| D1 D2 | Schottky diode | BAT85 | 2 | 0.30 | [Buy](https://www.aliexpress.com/wholesale?SearchText=BAT85+schottky+diode) |
-| C1 C3 C4 | Capacitor | 100nF ceramic | 3 | 0.15 | [Buy](https://www.aliexpress.com/wholesale?SearchText=100nF+ceramic+capacitor) |
-| C2 | Capacitor | 10uF electrolytic | 1 | 0.15 | [Buy](https://www.aliexpress.com/wholesale?SearchText=10uF+electrolytic+capacitor) |
-| R3 | Resistor | 10 ohm | 1 | 0.15 | [Buy](https://www.aliexpress.com/wholesale?SearchText=10+ohm+resistor+1%2F4W) |
-| R4 | Resistor | 1k | 1 | 0.15 | [Buy](https://www.aliexpress.com/wholesale?SearchText=1k+ohm+resistor+1%2F4W) |
-| U2 | Voltage reference | LM4040-3.0 | 1 | 0.80 | [Buy](https://www.aliexpress.com/wholesale?SearchText=LM4040+3.0V+TO-92) |
-| U3 | Op-amp | MCP6002 | 1 | 0.60 | [Buy](https://www.aliexpress.com/wholesale?SearchText=MCP6002+DIP-8) |
-| J5 | Pin header male | 1x2 | 1 | 0.10 | [Buy](https://www.aliexpress.com/wholesale?SearchText=2.54mm+pin+header+male) |
-| J6 | Pin header female | 1x10 | 1 | 0.30 | [Buy](https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x10) |
-| - | Pin header female | 1x20 | 2 | 0.80 | [Buy](https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x20) |
-| - | Pin header female | 1x8 | 1 | 0.30 | [Buy](https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x8) |
-| - | Pin header female | 1x5 | 2 | 0.30 | [Buy](https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x5) |
-| - | Standoffs and screws | M3 set | 4 | 1.10 | [Buy](https://www.aliexpress.com/wholesale?SearchText=M3+standoff+screw+nut+set) |
-| - | BNC to alligator clip leads | 50ohm | 1 | 2.20 | [Buy](https://www.aliexpress.com/wholesale?SearchText=BNC+to+alligator+clip+cable) |
-| - | PCB (custom, 2-layer) | Picoscope board | 1 | 2.00 | [Buy](https://jlcpcb.com) |
+| Ref | Part | Value | Qty | Unit price (USD) | Link | Ownership |
+|---|---|---|---:|---:|---|---|
+| U1 | Raspberry Pi Pico | RP2040 | 1 | 5.50 | [Link](https://www.aliexpress.com/wholesale?SearchText=Raspberry+Pi+Pico) | NO |
+| J1 | 2.5in SPI TFT display | ILI9341 or ST7789 | 1 | 9.50 | [Link](https://www.aliexpress.com/wholesale?SearchText=2.5+inch+SPI+TFT+display) | NO |
+| J2 J3 | Rotary encoder | KY-040 | 2 | 1.60 | [Link](https://www.aliexpress.com/wholesale?SearchText=KY-040+rotary+encoder) | NO |
+| J4 | BNC socket female 50ohm | Right angle PCB mount | 1 | 0.52 | [Link](https://www.aliexpress.com/wholesale?SearchText=BNC+KE+Q9+female+right+angle+PCB+50ohm) | NO |
+| R1 | Resistor | 100k 1% | 1 | 0.00 | [Link](https://www.aliexpress.com/wholesale?SearchText=100k+ohm+1%25+resistor+1%2F4W) | YES |
+| R2 | Resistor | 47k 1% | 1 | 0.00 | [Link](https://www.aliexpress.com/wholesale?SearchText=47k+ohm+1%25+resistor+1%2F4W) | YES |
+| D1 D2 | Schottky diode | BAT85 | 2 | 0.30 | [Link](https://www.aliexpress.com/wholesale?SearchText=BAT85+schottky+diode) | NO |
+| C1 C3 C4 | Capacitor | 100nF ceramic | 3 | 0.00 | [Link](https://www.aliexpress.com/wholesale?SearchText=100nF+ceramic+capacitor) | YES |
+| C2 | Capacitor | 10uF electrolytic | 1 | 0.00 | [Link](https://www.aliexpress.com/wholesale?SearchText=10uF+electrolytic+capacitor) | YES |
+| R3 | Resistor | 10 ohm | 1 | 0.00 | [Link](https://www.aliexpress.com/wholesale?SearchText=10+ohm+resistor+1%2F4W) | YES |
+| R4 | Resistor | 1k | 1 | 0.00 | [Link](https://www.aliexpress.com/wholesale?SearchText=1k+ohm+resistor+1%2F4W) | YES |
+| U3 | Op-amp | MCP6002 | 1 | 0.60 | [Link](https://www.aliexpress.com/wholesale?SearchText=MCP6002+DIP-8) | NO |
+| J5 | Pin header male | 1x2 | 1 | 0.00 | [Link](https://www.aliexpress.com/wholesale?SearchText=2.54mm+pin+header+male) | YES |
+| J6 | Pin header female | 1x10 | 1 | 0.00 | [Link](https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x10) | YES |
+| - | Pin header female | 1x20 | 2 | 0.00 | [Link](https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x20) | YES |
+| - | Pin header female | 1x8 | 1 | 0.00 | [Link](https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x8) | YES |
+| - | Pin header female | 1x5 | 2 | 0.00 | [Link](https://www.aliexpress.com/wholesale?SearchText=2.54mm+female+header+1x5) | YES |
+| - | Standoffs and screws | M3 set | 4 | 0.00 | [Link](https://www.aliexpress.com/wholesale?SearchText=M3+standoff+screw+nut+set) | YES |
+| - | BNC to alligator clip leads | 50ohm | 1 | 8.00 | [Link](https://www.aliexpress.com/wholesale?SearchText=BNC+to+alligator+clip+cable) | NO |
+| - | PCB (custom, 2-layer) | Picoscope board | 1 | 10.00 | [JLCPCB](https://jlcpcb.com) | NO |
 
-**Total ~33.42**
+**TOTAL: $36.02 USD**
 
 ## Firmware
 
