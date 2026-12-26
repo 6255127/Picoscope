@@ -24,7 +24,7 @@ A small DIY oscilloscope built around a Raspberry Pi Pico. It reads a signal on 
 | Usable bandwidth | roughly 50 kHz |
 | Resolution | 12-bit on paper, about 9 bits in practice |
 
-**Do not connect mains or anything above 10 V.**
+
 
 ## Hardware
 
@@ -34,8 +34,6 @@ A small DIY oscilloscope built around a Raspberry Pi Pico. It reads a signal on 
 - BNC input socket
 - Custom 2-layer PCB (KiCad)
 - Input divider: 100k + 47k, with two BAT85 diodes clamping to 3V3 and GND
-- Optional: LM4040 3.0 V reference, MCP6002 buffer, header for a fast external ADC later
-
 
 ## Pinout
 
@@ -49,7 +47,7 @@ A small DIY oscilloscope built around a Raspberry Pi Pico. It reads a signal on 
 | Test signal out | GP22 |
 | Free for a future ADC | GP0 to GP9 |
 
-Encoders and screen run from 3V3, never 5V.
+Encoders and screen run from 3V3,
 
 ## Design
 
@@ -100,16 +98,8 @@ Prices are rough USD estimates per unit. Links are AliExpress searches, so pick 
 
 ## Firmware
 
-The firmware reads the voltage on GP26 with the Pico's 12-bit ADC (values 0 to 4095), 300 times per frame. It maps each reading to a pixel height and joins the points with drawLine() on the ILI9341 screen over SPI. It erases the old trace in black first to avoid flicker, then repeats. It uses polled analogRead() with no trigger, so the wave can drift sideways.
+The firmware reads the voltage on GP26 with the Pico's 12-bit ADC (values 0 to 4095), 300 times per frame. It maps each reading to a pixel height and joins the points with drawLine() on the ILI9341 screen over SPI. It uses polled analogRead() with no trigger, so the wave can drift sideways.
 
-## for later
-
-- AC/DC coupling switch and a range switch
-- Offset circuit to see negative voltages
-- Calibration against a known voltage
-- FFT view and USB streaming
-- Faster parallel ADC (AD9280 or AD9226)
-- 3D-printed case
 
 ## References
 
