@@ -8,7 +8,7 @@ It is a cheap alternate to oscilloscope made using raspberry pi pico and 2.4 inc
 
 
 ## What it does
--It only has  a range of +ve 10v
+- It only has  a range of +ve 10v
 - Output on the 2.4" dispaly
 - Able to read both vpp and frequency
 - Has 2 encoder with one for time scale adjustment and the other one for trigger scale 
@@ -50,7 +50,7 @@ Encoders and screen run from 3V3
 
 ## Some oscilloscope trerminology
 
-I never actually understood the oscilloscope terminology before this project after watching many YouTube videos i have  a rough idea
+I never actually understood the oscilloscope terminology before this project after watching many YouTube videos i have  a rough idea. Oscilloscope basically consists of 4 system (horizontal,vertical,time,trigger).
 <img width="550" height="345" alt="image" src="https://github.com/user-attachments/assets/ee7393ca-b60a-4136-9f9a-f5064e779d8b" />
 
 
