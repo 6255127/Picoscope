@@ -3,7 +3,7 @@ title: "Picoscope"
 github: "https://github.com/6255127/Picoscope"
 description: " A cheap Oscilloscope"
 created_at: "2026-12-08"
-total_time: "6h 12m"
+total_time: "8h 12m"
 ---
 
 # December 8, 2026: Schematic
@@ -39,5 +39,22 @@ Started working on the assembly and i wanted it to be open enclosure and PCB san
 
 Complete firmware and for now its just displaying the input on a graph and that's it but when i have the hardware i will improve it and calibrate it better. In final version i am planning to have it behave like similar to real oscilloscope and have option to zoom in and change setting but for now it would do. I did use AI for structuring .
 ![](https://fabricate.hackclub-assets.com/58fd2624b85960d01e1c05170524fed54600ca299a34f230fa92ea94084830a8/image-png/image.png)
+
+**Total time spent: 1h**
+
+# December 21, 2026: 3D Case
+<!-- fabricate:entry 7348 -->
+
+I made a 3d enclosure for the the picoscope.  I forgot to do it earlier so i am doing it right now. its just a basic case with  a translucent cover and cut-outs for the usb and probe jack
+![](https://fabricate.hackclub-assets.com/3469033c6212399be4135620d84501400544e72016a795c290decfc194a180dc/image-png/Screenshot%202026-12-21%20212656.png)
+
+**Total time spent: 1h**
+
+# December 26, 2026: AI Disclosure
+<!-- fabricate:entry 8024 -->
+
+I apologize for not disclosing my AI use earlier. after making my schematic i ran it through an AI for potential problems and it did fix a few like TOUCH_INPUT and SD_IN and i did review the changes and after that i a few iterations by myself fixing some more issues and the current Schematic  is not the first version i made  and in PCb i did everything myself except when  used AI for converting an image to silkscreen, i did try to do it myself but could not get it to work so i  gave AI an image and asked it to add as silkscreen in the PCB , it was only for cosmetic purpose so i did not think it was going to be an issue .
+I rewrote the readme again but the structure is still the same though 
+![](https://fabricate.hackclub-assets.com/13784398cafd9977090b00a858ee43d41a7c8e75f84fd2d7f6d55dd4f087ed71/image-png/image.png)
 
 **Total time spent: 1h**
