@@ -63,6 +63,8 @@ Design consists of the main pcb with all components mounted on top except the ba
 
 ## PCB
 Its 2 layer pcb with all components on top and a beautiful silkscreen on the back (I used AI for silkscreen). There is ground zone on both back and front copper layers
+
+
 <img width="644" height="318" alt="Screenshot 2026-12-08 210958" src="https://github.com/user-attachments/assets/68d33ac2-e835-4d5f-99d3-b2193e05ac96" />
 <img width="674" height="332" alt="Screenshot 2026-12-08 210937" src="https://github.com/user-attachments/assets/1601aac7-e8b7-4d1b-ba9c-a50fe565ab2f" />
 <img width="1043" height="579" alt="Screenshot 2026-12-08 204019" src="https://github.com/user-attachments/assets/1de89656-7f2f-4d9d-8e35-03cb24e663ae" />
