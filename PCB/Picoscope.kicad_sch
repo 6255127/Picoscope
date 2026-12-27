@@ -5,7 +5,7 @@
 	(uuid "1deb124f-9bb5-43cf-a19a-9b130e1501e0")
 	(paper "A4")
 	(title_block
-		(title "Pico Mini Oscilloscope")
+		(title "Picoscope")
 		(date "2026-12-08")
 		(rev "2")
 	)
@@ -2621,7 +2621,7 @@
 			(symbol "TFT_SPI_Touch_Header_1_1"
 				(rectangle
 					(start -1.27 16.51)
-					(end 8.89 -19.05)
+					(end 11.43 -19.05)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -3348,22 +3348,10 @@
 		(uuid "d971721d-c6ae-4235-afd7-331de917ea23")
 	)
 	(junction
-		(at 38.1 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "26488bd6-5c79-4f40-9686-d690b6c93fa9")
-	)
-	(junction
 		(at 71.12 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4bdf254b-5e0e-4dff-aa8a-2490e498385d")
-	)
-	(junction
-		(at 38.1 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "71670bef-f6b5-4ea4-a335-f01fe5d78dbf")
 	)
 	(junction
 		(at 55.88 101.6)
@@ -3743,6 +3731,16 @@
 	)
 	(wire
 		(pts
+			(xy 236.22 116.84) (xy 236.22 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ebe6687-49a4-4d73-b173-3b5b1575b004")
+	)
+	(wire
+		(pts
 			(xy 124.46 101.6) (xy 119.38 101.6)
 		)
 		(stroke
@@ -3753,7 +3751,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 40.64) (xy 261.62 40.64)
+			(xy 264.16 40.64) (xy 233.68 40.64)
 		)
 		(stroke
 			(width 0)
@@ -3793,7 +3791,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 101.6) (xy 38.1 101.6)
+			(xy 35.56 101.6) (xy 41.91 101.6)
 		)
 		(stroke
 			(width 0)
@@ -3803,13 +3801,23 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 116.84) (xy 261.62 116.84)
+			(xy 264.16 116.84) (xy 236.22 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "68e45c21-86f2-4cd6-bece-96f44ccefbf8")
+	)
+	(wire
+		(pts
+			(xy 236.22 142.24) (xy 236.22 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6952e6fb-7db5-4e69-b68f-d8c0f2b55239")
 	)
 	(wire
 		(pts
@@ -3823,7 +3831,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 144.78) (xy 261.62 144.78)
+			(xy 264.16 144.78) (xy 259.08 144.78)
 		)
 		(stroke
 			(width 0)
@@ -3843,13 +3851,13 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 101.6) (xy 41.91 101.6)
+			(xy 233.68 40.64) (xy 233.68 43.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "78ec6bd9-4b23-4c7b-91c3-0432e0eca08a")
+		(uuid "73d0f3e6-3931-4f3e-88bc-0f32de3cf246")
 	)
 	(wire
 		(pts
@@ -3863,7 +3871,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 38.1) (xy 261.62 38.1)
+			(xy 264.16 38.1) (xy 259.08 38.1)
 		)
 		(stroke
 			(width 0)
@@ -3953,6 +3961,16 @@
 	)
 	(wire
 		(pts
+			(xy 259.08 119.38) (xy 259.08 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0187a1f-53b2-4cd1-a1b8-b7035bfa4b43")
+	)
+	(wire
+		(pts
 			(xy 170.18 124.46) (xy 172.72 124.46)
 		)
 		(stroke
@@ -3963,7 +3981,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 55.88) (xy 261.62 55.88)
+			(xy 264.16 55.88) (xy 228.6 55.88)
 		)
 		(stroke
 			(width 0)
@@ -3993,16 +4011,6 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 99.06) (xy 38.1 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b5c1fb73-2fc6-4e2d-bfad-c44519cb93a1")
-	)
-	(wire
-		(pts
 			(xy 218.44 69.85) (xy 228.6 69.85)
 		)
 		(stroke
@@ -4010,6 +4018,16 @@
 			(type default)
 		)
 		(uuid "b69e6acc-3754-482e-8a1c-3c780d39f60a")
+	)
+	(wire
+		(pts
+			(xy 259.08 144.78) (xy 259.08 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9729f6f-7db7-446c-945b-745681fd785a")
 	)
 	(wire
 		(pts
@@ -4043,7 +4061,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 119.38) (xy 261.62 119.38)
+			(xy 264.16 119.38) (xy 259.08 119.38)
 		)
 		(stroke
 			(width 0)
@@ -4063,17 +4081,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 63.5) (xy 41.91 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c97c4ccb-2d80-42f0-8b96-fc1d917a3b68")
-	)
-	(wire
-		(pts
-			(xy 264.16 142.24) (xy 261.62 142.24)
+			(xy 264.16 142.24) (xy 236.22 142.24)
 		)
 		(stroke
 			(width 0)
@@ -4093,13 +4101,23 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 63.5) (xy 38.1 63.5)
+			(xy 35.56 63.5) (xy 41.91 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "cdc1601d-25e2-4bdc-bdfe-0edf2768ce41")
+	)
+	(wire
+		(pts
+			(xy 259.08 38.1) (xy 259.08 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce6d6111-af0f-43be-ac23-6e33d00d4c65")
 	)
 	(wire
 		(pts
@@ -4120,16 +4138,6 @@
 			(type default)
 		)
 		(uuid "cf55a13e-7640-473b-8151-512cd53caa3d")
-	)
-	(wire
-		(pts
-			(xy 38.1 62.23) (xy 38.1 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d60684b0-e2eb-4712-bde0-ce1a760caead")
 	)
 	(wire
 		(pts
@@ -4273,6 +4281,16 @@
 	)
 	(wire
 		(pts
+			(xy 228.6 55.88) (xy 228.6 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fad0cd21-7d69-4b5a-9814-1957742fa08b")
+	)
+	(wire
+		(pts
 			(xy 170.18 91.44) (xy 175.26 91.44)
 		)
 		(stroke
@@ -4291,28 +4309,8 @@
 		)
 		(uuid "fcbd8fd7-3b65-4190-8cbe-7d61270bb55c")
 	)
-	(label "Probe2_Jack"
-		(at 38.1 99.06 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a5c28e5a-534e-4f63-b9fa-12433ca22ec5")
-	)
-	(label "Probe1_Jack"
-		(at 38.1 62.23 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c34591cf-4c8a-486c-87ea-42340d370f57")
-	)
-	(global_label "Screen_Reset"
-		(shape output)
+	(global_label "Screen_rst"
+		(shape input)
 		(at 251.46 45.72 180)
 		(fields_autoplaced yes)
 		(effects
@@ -4335,8 +4333,8 @@
 			)
 		)
 	)
-	(global_label "Spi_Clock"
-		(shape output)
+	(global_label "Sck"
+		(shape input)
 		(at 251.46 60.96 180)
 		(fields_autoplaced yes)
 		(effects
@@ -4359,7 +4357,7 @@
 			)
 		)
 	)
-	(global_label "Knob1_Button"
+	(global_label "Enc1_sw"
 		(shape input)
 		(at 251.46 114.3 180)
 		(fields_autoplaced yes)
@@ -4383,8 +4381,8 @@
 			)
 		)
 	)
-	(global_label "Touch_Select"
-		(shape output)
+	(global_label "Touch_cs"
+		(shape input)
 		(at 119.38 104.14 180)
 		(fields_autoplaced yes)
 		(effects
@@ -4407,7 +4405,7 @@
 			)
 		)
 	)
-	(global_label "Spi_Data_In"
+	(global_label "Miso"
 		(shape input)
 		(at 175.26 88.9 0)
 		(fields_autoplaced yes)
@@ -4431,7 +4429,7 @@
 			)
 		)
 	)
-	(global_label "Knob2_Clock"
+	(global_label "Enc2_clk"
 		(shape input)
 		(at 251.46 134.62 180)
 		(fields_autoplaced yes)
@@ -4455,7 +4453,7 @@
 			)
 		)
 	)
-	(global_label "Knob1_Button"
+	(global_label "Enc1_sw"
 		(shape input)
 		(at 119.38 116.84 180)
 		(fields_autoplaced yes)
@@ -4479,7 +4477,7 @@
 			)
 		)
 	)
-	(global_label "Touch_Alert"
+	(global_label "Touch_irq"
 		(shape input)
 		(at 251.46 71.12 180)
 		(fields_autoplaced yes)
@@ -4503,8 +4501,8 @@
 			)
 		)
 	)
-	(global_label "Screen_Select"
-		(shape output)
+	(global_label "Screen_cs"
+		(shape input)
 		(at 251.46 43.18 180)
 		(fields_autoplaced yes)
 		(effects
@@ -4527,7 +4525,7 @@
 			)
 		)
 	)
-	(global_label "Spi_Data_In"
+	(global_label "Miso"
 		(shape input)
 		(at 251.46 68.58 180)
 		(fields_autoplaced yes)
@@ -4551,8 +4549,8 @@
 			)
 		)
 	)
-	(global_label "Spi_Data_Out"
-		(shape output)
+	(global_label "Mosi"
+		(shape input)
 		(at 251.46 66.04 180)
 		(fields_autoplaced yes)
 		(effects
@@ -4575,8 +4573,8 @@
 			)
 		)
 	)
-	(global_label "Screen_Data_Cmd"
-		(shape output)
+	(global_label "Screen_dc"
+		(shape input)
 		(at 251.46 48.26 180)
 		(fields_autoplaced yes)
 		(effects
@@ -4599,7 +4597,7 @@
 			)
 		)
 	)
-	(global_label "Probe2_Signal"
+	(global_label "Probe2"
 		(shape input)
 		(at 175.26 116.84 0)
 		(fields_autoplaced yes)
@@ -4623,7 +4621,7 @@
 			)
 		)
 	)
-	(global_label "Touch_Alert"
+	(global_label "Touch_irq"
 		(shape input)
 		(at 119.38 101.6 180)
 		(fields_autoplaced yes)
@@ -4647,7 +4645,7 @@
 			)
 		)
 	)
-	(global_label "Knob1_Data"
+	(global_label "Enc1_dt"
 		(shape input)
 		(at 119.38 114.3 180)
 		(fields_autoplaced yes)
@@ -4671,7 +4669,7 @@
 			)
 		)
 	)
-	(global_label "Knob2_Button"
+	(global_label "Enc2_sw"
 		(shape input)
 		(at 251.46 139.7 180)
 		(fields_autoplaced yes)
@@ -4695,8 +4693,8 @@
 			)
 		)
 	)
-	(global_label "Spi_Data_Out"
-		(shape output)
+	(global_label "Mosi"
+		(shape input)
 		(at 175.26 96.52 0)
 		(fields_autoplaced yes)
 		(effects
@@ -4719,7 +4717,7 @@
 			)
 		)
 	)
-	(global_label "Knob2_Data"
+	(global_label "Enc2_dt"
 		(shape input)
 		(at 119.38 121.92 180)
 		(fields_autoplaced yes)
@@ -4743,8 +4741,8 @@
 			)
 		)
 	)
-	(global_label "Spi_Clock"
-		(shape output)
+	(global_label "Sck"
+		(shape input)
 		(at 251.46 53.34 180)
 		(fields_autoplaced yes)
 		(effects
@@ -4767,7 +4765,7 @@
 			)
 		)
 	)
-	(global_label "Probe1_Signal"
+	(global_label "Probe1"
 		(shape input)
 		(at 78.74 63.5 0)
 		(fields_autoplaced yes)
@@ -4791,7 +4789,7 @@
 			)
 		)
 	)
-	(global_label "Probe2_Signal"
+	(global_label "Probe2"
 		(shape input)
 		(at 78.74 101.6 0)
 		(fields_autoplaced yes)
@@ -4815,8 +4813,8 @@
 			)
 		)
 	)
-	(global_label "Screen_Reset"
-		(shape output)
+	(global_label "Screen_rst"
+		(shape input)
 		(at 175.26 101.6 0)
 		(fields_autoplaced yes)
 		(effects
@@ -4839,8 +4837,8 @@
 			)
 		)
 	)
-	(global_label "Test_Signal"
-		(shape output)
+	(global_label "Test_out"
+		(shape input)
 		(at 175.26 104.14 0)
 		(fields_autoplaced yes)
 		(effects
@@ -4863,7 +4861,7 @@
 			)
 		)
 	)
-	(global_label "Knob2_Data"
+	(global_label "Enc2_dt"
 		(shape input)
 		(at 251.46 137.16 180)
 		(fields_autoplaced yes)
@@ -4887,8 +4885,8 @@
 			)
 		)
 	)
-	(global_label "Touch_Select"
-		(shape output)
+	(global_label "Touch_cs"
+		(shape input)
 		(at 251.46 63.5 180)
 		(fields_autoplaced yes)
 		(effects
@@ -4911,7 +4909,7 @@
 			)
 		)
 	)
-	(global_label "Knob1_Clock"
+	(global_label "Enc1_clk"
 		(shape input)
 		(at 251.46 109.22 180)
 		(fields_autoplaced yes)
@@ -4935,8 +4933,8 @@
 			)
 		)
 	)
-	(global_label "Spi_Clock"
-		(shape output)
+	(global_label "Sck"
+		(shape input)
 		(at 175.26 93.98 0)
 		(fields_autoplaced yes)
 		(effects
@@ -4959,8 +4957,8 @@
 			)
 		)
 	)
-	(global_label "Screen_Data_Cmd"
-		(shape output)
+	(global_label "Screen_dc"
+		(shape input)
 		(at 175.26 99.06 0)
 		(fields_autoplaced yes)
 		(effects
@@ -4983,7 +4981,7 @@
 			)
 		)
 	)
-	(global_label "Knob2_Button"
+	(global_label "Enc2_sw"
 		(shape input)
 		(at 119.38 124.46 180)
 		(fields_autoplaced yes)
@@ -5007,7 +5005,7 @@
 			)
 		)
 	)
-	(global_label "Spi_Data_In"
+	(global_label "Miso"
 		(shape input)
 		(at 251.46 58.42 180)
 		(fields_autoplaced yes)
@@ -5031,7 +5029,7 @@
 			)
 		)
 	)
-	(global_label "Knob1_Data"
+	(global_label "Enc1_dt"
 		(shape input)
 		(at 251.46 111.76 180)
 		(fields_autoplaced yes)
@@ -5055,8 +5053,8 @@
 			)
 		)
 	)
-	(global_label "Test_Signal"
-		(shape output)
+	(global_label "Test_out"
+		(shape input)
 		(at 48.26 160.02 0)
 		(fields_autoplaced yes)
 		(effects
@@ -5079,8 +5077,8 @@
 			)
 		)
 	)
-	(global_label "Spi_Data_Out"
-		(shape output)
+	(global_label "Mosi"
+		(shape input)
 		(at 251.46 50.8 180)
 		(fields_autoplaced yes)
 		(effects
@@ -5103,7 +5101,7 @@
 			)
 		)
 	)
-	(global_label "Knob1_Clock"
+	(global_label "Enc1_clk"
 		(shape input)
 		(at 119.38 111.76 180)
 		(fields_autoplaced yes)
@@ -5127,7 +5125,7 @@
 			)
 		)
 	)
-	(global_label "Knob2_Clock"
+	(global_label "Enc2_clk"
 		(shape input)
 		(at 119.38 119.38 180)
 		(fields_autoplaced yes)
@@ -5151,7 +5149,7 @@
 			)
 		)
 	)
-	(global_label "Probe1_Signal"
+	(global_label "Probe1"
 		(shape input)
 		(at 175.26 114.3 0)
 		(fields_autoplaced yes)
@@ -5175,8 +5173,8 @@
 			)
 		)
 	)
-	(global_label "Screen_Select"
-		(shape output)
+	(global_label "Screen_cs"
+		(shape input)
 		(at 175.26 91.44 0)
 		(fields_autoplaced yes)
 		(effects
@@ -5222,7 +5220,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 149.86 142.24 0)
+			(at 147.32 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5299,6 +5297,7 @@
 		)
 		(property "Value" "BAT85"
 			(at 60.96 95.25 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5442,7 +5441,7 @@
 		(dnp no)
 		(uuid "28a1e453-3ea6-44d4-83d9-269c94528da0")
 		(property "Reference" "D4"
-			(at 74.93 107.95 90)
+			(at 74.93 108.712 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5453,6 +5452,7 @@
 		)
 		(property "Value" "BAT85"
 			(at 76.2 110.49 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5511,7 +5511,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 261.62 38.1 90)
+		(at 259.08 35.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5532,7 +5532,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 255.27 38.1 90)
+			(at 259.08 32.004 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5588,7 +5588,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 261.62 116.84 90)
+		(at 236.22 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5609,7 +5609,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 255.27 116.84 90)
+			(at 236.22 110.744 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5686,7 +5686,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 220.98 85.09 0)
+			(at 218.44 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5763,6 +5763,7 @@
 		)
 		(property "Value" "BAT85"
 			(at 60.96 57.15 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5842,7 +5843,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 73.66 118.11 0)
+			(at 71.12 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5919,7 +5920,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 58.42 90.17 0)
+			(at 55.88 84.074 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5994,7 +5995,7 @@
 				)
 			)
 		)
-		(property "Value" "100k 1%"
+		(property "Value" "100k"
 			(at 45.72 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6073,7 +6074,7 @@
 				)
 			)
 		)
-		(property "Value" "Encoder 1 (KY-040)"
+		(property "Value" "Encoder 1"
 			(at 271.78 106.045 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6163,6 +6164,7 @@
 		)
 		(property "Value" "BAT85"
 			(at 76.2 72.39 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6319,7 +6321,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 154.94 63.5 0)
+			(at 152.4 57.404 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6396,7 +6398,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 214.63 139.7 0)
+			(at 212.09 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6542,7 +6544,7 @@
 		(dnp no)
 		(uuid "784c4087-facd-49f6-b9b1-8872a362319d")
 		(property "Reference" "U1"
-			(at 128.778 51.816 0)
+			(at 131.826 62.992 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6553,6 +6555,7 @@
 		)
 		(property "Value" "Raspberry Pi Pico"
 			(at 129.794 56.642 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6744,7 +6747,7 @@
 				)
 			)
 		)
-		(property "Value" "Encoder 2 (KY-040)"
+		(property "Value" "Encoder 2"
 			(at 271.78 131.445 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6907,7 +6910,7 @@
 				)
 			)
 		)
-		(property "Value" "47k 1%"
+		(property "Value" "47k"
 			(at 57.15 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6967,7 +6970,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 261.62 40.64 270)
+		(at 233.68 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6988,7 +6991,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 255.27 40.64 90)
+			(at 233.68 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7142,7 +7145,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 175.26 129.54 0)
+			(at 172.72 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7217,7 +7220,7 @@
 				)
 			)
 		)
-		(property "Value" "100k 1%"
+		(property "Value" "100k"
 			(at 45.72 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7277,7 +7280,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 261.62 142.24 90)
+		(at 236.22 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7298,7 +7301,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 255.27 142.24 90)
+			(at 236.22 136.144 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7375,7 +7378,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 66.04 80.01 0)
+			(at 63.5 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7531,7 +7534,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 73.66 80.01 0)
+			(at 71.12 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7608,7 +7611,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 58.42 52.07 0)
+			(at 55.88 45.974 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7744,7 +7747,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 261.62 144.78 270)
+		(at 259.08 147.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7765,7 +7768,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 255.27 144.78 90)
+			(at 259.08 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7840,7 +7843,7 @@
 				)
 			)
 		)
-		(property "Value" "47k 1%"
+		(property "Value" "47k"
 			(at 57.15 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7900,7 +7903,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 261.62 119.38 270)
+		(at 259.08 121.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7921,7 +7924,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 255.27 119.38 90)
+			(at 259.08 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7998,7 +8001,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 40.64 168.91 0)
+			(at 38.1 170.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8075,7 +8078,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 33.02 111.76 0)
+			(at 30.48 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8152,7 +8155,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 66.04 118.11 0)
+			(at 63.5 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8283,7 +8286,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 261.62 55.88 90)
+		(at 228.6 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8293,7 +8296,7 @@
 		(dnp no)
 		(uuid "d3f6d9ad-1aae-464d-9a1a-bc5b5fb3638d")
 		(property "Reference" "#PWR11"
-			(at 264.16 55.88 0)
+			(at 259.08 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8304,7 +8307,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 255.27 55.88 90)
+			(at 228.346 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8314,7 +8317,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 264.16 60.96 0)
+			(at 259.08 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8325,7 +8328,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 264.16 63.5 0)
+			(at 259.08 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8336,7 +8339,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 264.16 66.04 0)
+			(at 259.08 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8533,7 +8536,7 @@
 				)
 			)
 		)
-		(property "Value" "TFT 2.4in SPI Touch"
+		(property "Value" "TFT 2.4in"
 			(at 271.78 34.925 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8809,7 +8812,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 33.02 73.66 0)
+			(at 30.48 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
