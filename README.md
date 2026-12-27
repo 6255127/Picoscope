@@ -69,7 +69,8 @@ Its 2 layer pcb with all components on top and a beautiful silkscreen on the bac
 <img width="674" height="332" alt="Screenshot 2026-12-08 210937" src="https://github.com/user-attachments/assets/1601aac7-e8b7-4d1b-ba9c-a50fe565ab2f" />
 <img width="1043" height="579" alt="Screenshot 2026-12-08 204019" src="https://github.com/user-attachments/assets/1de89656-7f2f-4d9d-8e35-03cb24e663ae" />
 <img width="1036" height="564" alt="Screenshot 2026-12-08 204014" src="https://github.com/user-attachments/assets/f6644668-d7da-45e0-b0b2-cbde2d3014c4" />
-<img width="1172" height="743" alt="Screenshot 2026-12-08 204336" src="https://github.com/user-attachments/assets/cb68d789-6f28-4ac3-bad5-09c25a89d7a2" />
+<img width="1145" height="713" alt="image" src="https://github.com/user-attachments/assets/592e7c64-3e35-440d-b5f4-6fee570c70f4" />
+
 
 ## Case
 Case is just a a shell with a cover and i instead of using this case plan to use the spacers bcz to me personally the sandwich pcb just looks better
