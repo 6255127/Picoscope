@@ -106,7 +106,7 @@ The firmware reads the voltage on GP26 with the Pico's 12-bit ADC (values 0 to 4
 
 
 ## References
--https://www.youtube.com/watch?v=lSHAE_Y6snc&t=14s
+- https://www.youtube.com/watch?v=lSHAE_Y6snc&t=14s
 - [Pi Pico ADC input using DMA](https://iosoft.blog/pico-adc-dma/) - how the ADC FIFO and DMA are set up
 - Raspberry Pi pico-examples, `adc/dma_capture` - the same idea in the C SDK
 - https://www.youtube.com/watch?v=zqCbJo6mo7o
